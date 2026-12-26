@@ -1,0 +1,12 @@
+# 上游源码缓存（约 19MB，可重新下载）
+.cache/
+node_modules/
+backups/
+*.tmp
+*.log
+
+# 技能运行时的本地产物
+.less-ai-tone/
+video-lab/
+.agent-learning/
+lock.json

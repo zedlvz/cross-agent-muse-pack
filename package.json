@@ -1,0 +1,22 @@
+{
+  "name": "cross-agent-muse-pack",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "把 7 个热门 Muse Skill 变成 Codex / Claude / ChatGPT / 豆包 / DeepSeek Harness / Gemini / WorkBuddy 通用的技能包与安装器",
+  "bin": {
+    "muse-pack": "./src/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test "tests/*.test.mjs"",
+    "test:node": "node --test "tests/*.test.mjs"unit.test.mjs tests/install.test.mjs tests/active-learning.test.mjs",
+    "doctor": "node src/cli.mjs doctor",
+    "dry-run": "node src/cli.mjs install --all --dry-run",
+    "apply": "node src/cli.mjs install --all --apply",
+    "export": "node src/cli.mjs export",
+    "validate": "node src/cli.mjs validate"
+  },
+  "engines": {
+    "node": ">=20.11"
+  }
+}
